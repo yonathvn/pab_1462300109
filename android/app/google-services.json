@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757614588805",
+    "project_id": "praktikumpab-id",
+    "storage_bucket": "praktikumpab-id.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757614588805:android:c72b45a2bd37c7d7738aec",
+        "android_client_info": {
+          "package_name": "com.example.pab_1462300109"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKT7aKbbSaBjINbBkkvKifTba1Jf7LogI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
